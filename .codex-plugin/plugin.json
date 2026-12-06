@@ -1,0 +1,25 @@
+{
+  "name": "mstore-trade",
+  "version": "1.3.2",
+  "displayName": "LQHD 外贸提速工程团",
+  "description": "A Codex plugin (portable Agent Plugins format) for foreign trade customer development: eight specialist subagents and nine skills covering profiling, sourcing, background checks, Teyi lists, workbench ingestion, outreach emails, bounce governance and reporting.",
+  "author": {
+    "name": "M&Store",
+    "email": "mutian_xiangcai@outlook.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "foreign-trade",
+    "customer-sourcing",
+    "customer-development",
+    "outreach-email",
+    "background-check",
+    "workbench",
+    "mcp",
+    "codex"
+  ],
+  "settings": {
+    "agent": "lqhd-finder-team-lead"
+  },
+  "mcpServers": "./.mcp.json"
+}

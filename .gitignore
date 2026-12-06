@@ -1,0 +1,5 @@
+# WorkBuddy project memory and session data
+.workbuddy/
+
+# macOS
+.DS_Store
