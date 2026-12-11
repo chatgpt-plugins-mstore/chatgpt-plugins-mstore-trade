@@ -8,14 +8,14 @@ It also handles the two kinds of xlsx exported by Teyi Consulting — **company 
 
 | Item | Value |
 |----|----|
-| Identifier (`name`) | `mstore-trade` |
+| Identifier (`name`) | `mskit-trade` |
 | Type | Codex plugin — portable Agent Plugins format (skills + custom TOML subagents + MCP + project instructions) |
 | Manifest | `plugin.json` (root portable entry point; OpenAI settings under `extensions.com.openai`); compatibility fallback at `.codex-plugin/plugin.json` |
 | MCP declaration | `mcp.json` (root portable, `mskit-mcp-trade` → `http://localhost/mcp`); compatibility fallback at `.mcp.json` |
 | SessionStart hook | `hooks/hooks.json` → `hooks/scripts/session-context.js` injects business context, workbench rules and English-only mail policy |
 | Host | OpenAI Codex (plugins / custom agents / project instructions) |
 | Orchestration | main Codex agent (no dedicated lead subagent) |
-| Version | 1.3.3 |
+| Version | 1.3.4 |
 | Author | Ms&Kit <muyomuku@outlook.com> |
 | License | MIT |
 ## Signature Rule (hard rule)
@@ -26,7 +26,7 @@ Every drafted email MUST be displayed in the chat in full (subject, recipient, c
 ## Directory Structure
 
 ```
-mstore-trade/
+mskit-trade/
 ├── plugin.json                  # portable manifest (identity + extensions.com.openai display info)
 ├── mcp.json                     # portable MCP declaration (mskit-mcp-trade → http://localhost/mcp)
 ├── .codex-plugin/plugin.json    # compatibility fallback manifest
@@ -69,9 +69,9 @@ Codex discovers skills automatically from the root `skills/` directory — skill
 
 1. **Register the local marketplace** — put this directory where Codex can reach it, then run:
    ```
-   codex plugin marketplace add /absolute/path/to/mstore-trade
+   codex plugin marketplace add /absolute/path/to/mskit-trade
    ```
-   This plugin is also listed in the [`chatgpt-plugins-mstore-marketplace`](https://github.com/chatgpt-plugins-mstore/chatgpt-plugins-mstore-marketplace) catalog, which points at this repository over Git (`ref: main`), so it can be installed from that marketplace as well.
+   This plugin is also listed in the [`mskit-marketplace`](https://github.com/chatgpt-plugins-mskit/chatgpt-plugins-mskit-marketplace) catalog, which points at this repository over Git (`ref: main`), so it can be installed from that marketplace as well.
 
 2. **Enable the custom subagents** — copy the TOML role files into your project so Codex loads them as subagents:
    ```

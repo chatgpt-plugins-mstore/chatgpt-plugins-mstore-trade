@@ -1,6 +1,6 @@
 {
-  "name": "mstore-trade",
-  "version": "1.3.3",
+  "name": "mskit-trade",
+  "version": "1.3.4",
   "description": "A Codex plugin (portable Agent Plugins format) for foreign trade customer development: seven specialist subagents and eight skills covering profiling, sourcing, background checks, Teyi lists, workbench ingestion, outreach emails, bounce governance and reporting.",
   "author": {
     "name": "Ms&Kit",
