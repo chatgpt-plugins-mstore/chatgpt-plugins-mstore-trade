@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "lqhd-mcp-server": {
+    "mskit-mcp-trade": {
       "type": "http",
       "url": "http://localhost/mcp",
       "description": "LQHD workbench service — injects leads, match scores and outreach emails, and pulls company, contact and email-history records."

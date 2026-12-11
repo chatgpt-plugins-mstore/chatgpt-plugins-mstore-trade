@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mstore-trade",
+  "version": "1.3.3",
+  "description": "A Codex plugin for foreign trade customer development: seven specialist subagents and eight skills covering profiling, sourcing, background checks, Teyi lists, workbench ingestion, outreach emails, bounce governance and reporting.",
+  "author": {
+    "name": "Ms&Kit",
+    "email": "muyomuku@outlook.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "foreign-trade",
+    "customer-sourcing",
+    "customer-development",
+    "outreach-email",
+    "background-check",
+    "workbench",
+    "mcp",
+    "codex"
+  ],
+  "extensions": {
+    "com.openai": {
+      "hooks": "./hooks/hooks.json",
+      "interface": {
+        "displayName": "TradeKit",
+        "shortDescription": "Foreign trade customer development skills and subagents for Codex",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ]
+      }
+    }
+  }
+}
